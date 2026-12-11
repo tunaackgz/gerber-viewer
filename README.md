@@ -25,6 +25,12 @@ A modern, offline Gerber and drill viewer for checking PCB fabrication data befo
 - Stackup editor with a material library (FR-4, Rogers, Megtron, Taconic, …), copper weights and a cross-section drawing; the 3D view uses its thickness
 - Impedance and current calculator: microstrip, grounded CPW, stripline, edge-coupled pairs, IPC-2221 current, loss and delay
 - Net rules: give a traced net a target impedance, tolerance, frequency and maximum current; the check measures the real CPWG gap and the actual reference plane under every sample, flags plane voids, narrow tracks and too few vias
+- RF checks: via-fence pitch and signal-via return (stitching) vias against λg/10 – λg/20 at the rule frequency
+- Differential pair rules: Zdiff, pair spacing / coupling and P/N skew
+- Power rules: worst-path DC resistance and voltage drop, current bottleneck (IPC-2221) and via current
+- Length / delay matching groups with per-net skew
+- Board-wide reference-plane scan: tracks that cross a void or split in the plane underneath
+- IPC-D-356 netlist import: compares the CAD netlist with the Gerber copper and reports shorts, opens and test points that are not on a pad
 
 **3D view**
 - Realistic bare board: solder mask colour, silkscreen, ENIG / HASL / silver / OSP finish, board thickness
@@ -34,7 +40,7 @@ A modern, offline Gerber and drill viewer for checking PCB fabrication data befo
 - X-ray with exploded copper layers and a cross-section cut through the stack
 
 **Report**
-- One-click printable report (save as PDF) with 2D and 3D views, checks, layer stack and drill table
+- One-click printable report (save as PDF) with 2D and 3D views, checks, layer stack, stackup, electrical rules, plane scan, netlist comparison and drill table
 
 ## Use it offline
 
