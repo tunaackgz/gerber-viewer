@@ -21,9 +21,15 @@ A modern, offline Gerber and drill viewer for checking PCB fabrication data befo
 - Net tracing: highlights all copper connected to a clicked object on every layer, through plated holes and negative planes
 - Aperture and drill tables, quick checks (outline, alignment, drill format, smallest drill and track)
 
+**Stackup and electrical rules**
+- Stackup editor with a material library (FR-4, Rogers, Megtron, Taconic, …), copper weights and a cross-section drawing; the 3D view uses its thickness
+- Impedance and current calculator: microstrip, grounded CPW, stripline, edge-coupled pairs, IPC-2221 current, loss and delay
+- Net rules: give a traced net a target impedance, tolerance, frequency and maximum current; the check measures the real CPWG gap and the actual reference plane under every sample, flags plane voids, narrow tracks and too few vias
+
 **3D view**
 - Realistic bare board: solder mask colour, silkscreen, ENIG / HASL / silver / OSP finish, board thickness
-- Free 360° rotation, `F` flips the board, lighting modes including unlit
+- Free 360° rotation, Altium-style rotation gizmo on Shift, `F` flips the board, `0` returns to top view, lighting modes including unlit
+- Single layer mode and 2D highlights carry over to 3D
 - Layer list controls the 3D view (hide the mask to see the copper)
 - X-ray with exploded copper layers and a cross-section cut through the stack
 
