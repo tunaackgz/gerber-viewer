@@ -36,9 +36,10 @@ holder. It is a personal project and is not affiliated with any employer.
 
 5. THIRD-PARTY COMPONENTS
    The Software embeds three.js (MIT License, (c) 2010-2026 three.js
-   authors), fflate (MIT License, (c) 2023 Arjun Barrett) and clipper-lib
-   (Boost Software License 1.0, (c) Angus Johnson). Those components remain
-   under their own licenses.
+   authors), fflate (MIT License, (c) 2026 Arjun Barrett) and clipper-lib
+   (Boost Software License 1.0, (c) Angus Johnson 2010-2017). Their license
+   notices are reproduced at the top of index.html, and those components
+   remain under their own licenses.
 
 For permission requests, contact the author through
 https://github.com/tunaackgz.
