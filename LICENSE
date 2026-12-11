@@ -1,0 +1,44 @@
+Gerber Viewer
+Copyright (c) 2026 TunaBoy (github.com/tunaackgz). All rights reserved.
+
+This software, including its source code, design, user interface, icons and
+documentation (together, "the Software"), is the property of the copyright
+holder. It is a personal project and is not affiliated with any employer.
+
+1. FREE TO USE
+   You may use the Software free of charge, for personal, educational or
+   professional work, either through the official site
+   (https://tunaackgz.github.io/gerber-viewer/) or as an unmodified copy kept
+   on your own device for offline use.
+
+2. WHAT IS NOT PERMITTED
+   Without prior written permission from the copyright holder, you may not:
+   a) modify, translate, adapt or create derivative works of the Software
+      or any part of its source code;
+   b) copy, publish, re-host, redistribute, sublicense or sell the Software
+      or any part of it, including on other websites, repositories or app
+      stores;
+   c) remove, alter or hide this notice or any author or copyright notice;
+   d) present the Software, or any part of it, as your own work.
+
+3. NO WARRANTY
+   The Software is provided "as is", without warranty of any kind, express
+   or implied, including but not limited to accuracy, fitness for a
+   particular purpose and non-infringement. The Software is an inspection
+   aid; it does not replace the design rule check of your CAD tool or the
+   CAM review of your PCB manufacturer. Verify critical findings
+   independently before releasing a design to production.
+
+4. LIMITATION OF LIABILITY
+   In no event shall the copyright holder be liable for any claim, damages
+   or other liability arising from the use of, or inability to use, the
+   Software.
+
+5. THIRD-PARTY COMPONENTS
+   The Software embeds three.js (MIT License, (c) 2010-2026 three.js
+   authors), fflate (MIT License, (c) 2023 Arjun Barrett) and clipper-lib
+   (Boost Software License 1.0, (c) Angus Johnson). Those components remain
+   under their own licenses.
+
+For permission requests, contact the author through
+https://github.com/tunaackgz.
